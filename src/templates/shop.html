@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop the breathable dog muzzle — S–XL, $10.99 | Paw &amp; Trail</title>
+<meta name="description" content="Soft, breathable dog muzzle in four sizes (S–XL) at one price — $10.99. Free US shipping over {{FREE_SHIP}}, delivered in 3–5 days.">
+<link rel="canonical" href="{{SITE_URL}}/shop/">
+<meta property="og:title" content="Shop dog gear | Paw &amp; Trail">
+<meta property="og:description" content="Soft mesh dog muzzle for walks, vet visits, grooming and training. Four sizes, one price.">
+<meta property="og:image" content="{{SITE_URL}}{{OG_IMG}}">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{{HEADER}}
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> Shop</nav>
+      <h1>The muzzle</h1>
+      <p class="lede">One product, four sizes, one price — $10.99. Free US shipping over {{FREE_SHIP}}.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="shop-bar">
+        <div class="chips" id="filters">
+          <button class="chip is-active" type="button" data-filter="all">All</button>
+          {{FILTERS}}
+        </div>
+        <div class="shop-sort">
+          <label for="sort">Sort</label>
+          <select id="sort">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+          </select>
+        </div>
+      </div>
+      <p class="shop-count" id="shopCount"></p>
+      <div class="product-grid" id="productGrid">
+        {{GRID}}
+      </div>
+      <p class="empty" id="emptyState" hidden>No products match that filter.</p>
+    </div>
+  </section>
+</main>
+
+{{FOOTER}}
+<script src="/assets/js/app.js" defer></script>
+<script src="/assets/js/shop.js" defer></script>
+</body>
+</html>

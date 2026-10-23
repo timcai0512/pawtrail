@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your cart | Paw &amp; Trail</title>
+<meta name="description" content="Review your dog gear before checkout.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{{HEADER}}
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> Cart</nav>
+      <h1>Your cart</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap cart-layout">
+      <div class="cart-main">
+        <div id="cartItems"></div>
+        <p class="empty" id="cartEmpty" hidden>
+          Your cart is empty. <a href="/shop/">Start with a no-pull harness →</a>
+        </p>
+        <div class="ship-progress" id="shipProgress" hidden>
+          <p id="shipMsg"></p>
+          <div class="bar"><span id="shipBar"></span></div>
+        </div>
+
+        <form class="save-cart" id="saveCartForm" hidden>
+          <h2>Not ready to check out?</h2>
+          <p class="muted">Leave your email and we'll send this cart back to you — one email, no spam.</p>
+          <div class="save-cart-row">
+            <label class="sr-only" for="saveEmail">Email address</label>
+            <input id="saveEmail" name="saveEmail" type="email" placeholder="you@example.com" autocomplete="email">
+            <button class="btn btn-outline" type="submit">Email my cart</button>
+          </div>
+          <p class="form-note" id="saveNote" role="status"></p>
+        </form>
+      </div>
+
+      <aside class="cart-summary">
+        <h2>Order summary</h2>
+        <dl class="sum-rows">
+          <div><dt>Subtotal</dt><dd id="sumSubtotal">$0.00</dd></div>
+          <div><dt>Shipping</dt><dd id="sumShipping">—</dd></div>
+          <div class="sum-discount" id="sumDiscountRow" hidden><dt>Discount <span id="sumCouponName"></span></dt><dd id="sumDiscount">-$0.00</dd></div>
+          <div class="sum-total"><dt>Total</dt><dd id="sumTotal">$0.00</dd></div>
+        </dl>
+
+        <form class="coupon-form" id="couponForm">
+          <label class="sr-only" for="coupon">Discount code</label>
+          <input id="coupon" name="coupon" type="text" placeholder="Discount code" autocomplete="off">
+          <button class="btn btn-outline" type="submit">Apply</button>
+        </form>
+        <p class="form-note" id="couponNote" role="status"></p>
+
+        <button class="btn btn-primary btn-lg btn-block" id="checkoutBtn" type="button">Checkout</button>
+        <p class="secure-note">Secure payment by Stripe · Apple Pay · Google Pay</p>
+        <p class="form-note" id="checkoutNote" role="alert"></p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+{{FOOTER}}
+<script src="/assets/js/app.js" defer></script>
+<script src="/assets/js/cart.js" defer></script>
+</body>
+</html>

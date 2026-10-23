@@ -1,0 +1,505 @@
+{
+  "note": "归档：原 9 个 SKU，需要恢复时把它们放回 data/products.json 的 products 数组即可",
+  "products": [
+    {
+      "slug": "no-pull-tactical-harness",
+      "title": "No-Pull Tactical Dog Harness",
+      "subtitle": "Front-clip control for dogs that lunge at squirrels",
+      "category": "walking",
+      "price": 4900,
+      "compareAt": 6900,
+      "badge": "Best seller",
+      "rating": 4.8,
+      "reviews": 412,
+      "stock": 240,
+      "weightOz": 13,
+      "supplierSku": "WW-HAR-01",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Charcoal",
+            "Sage",
+            "Rust"
+          ]
+        }
+      ],
+      "bullets": [
+        "Front + back D-rings: clip at the chest to redirect pulling without choking",
+        "Four adjustment points, so it stays put on deep-chested and barrel-chested dogs",
+        "Breathable air-mesh lining — tested on 90°F walks without hotspots",
+        "Reflective stitching on all four sides for before-dawn and after-dark walks",
+        "Top grab handle for quick control at crossings, vet lobbies and trailheads"
+      ],
+      "description": "If your dog turns every walk into a tug-of-war, the problem is usually the gear, not the dog. Back-clip harnesses give a pulling dog something to lean into — they were designed for sled work. This harness adds a front chest ring so a lunge gently turns your dog back toward you instead of launching you forward.\n\nThe shell is 900D nylon with a padded air-mesh underside, and all four straps adjust independently. That matters for dogs who are narrow in the chest and wide in the ribs (or the reverse), because a two-strap harness always gaps somewhere. There is a grab handle on top for the moments you need to shorten the leash fast, and reflective stitching along every edge.",
+      "specs": {
+        "Material": "900D nylon shell, air-mesh lining",
+        "Hardware": "Zinc-alloy D-rings, Duraflex buckles",
+        "Sizes": "S / M / L / XL (see size chart)",
+        "Weight": "13 oz (size M)",
+        "Care": "Hand wash cold, air dry",
+        "Warranty": "12 months against defects"
+      },
+      "faq": [
+        {
+          "q": "How do I pick a size?",
+          "a": "Measure around the widest part of your dog's chest, just behind the front legs. S fits 18–22 in, M 22–27 in, L 27–33 in, XL 33–40 in. If your dog is between sizes, size up — all four straps adjust."
+        },
+        {
+          "q": "Does it work for a strong puller?",
+          "a": "Front-clip is the standard starting point for pullers because it redirects rather than restrains. Pair it with 5 minutes of loose-leash practice in the yard before your walk and most dogs improve within a week."
+        },
+        {
+          "q": "Can my dog wear it all day?",
+          "a": "It's padded and breathable, but we recommend taking any harness off indoors. Check the fit weekly if your dog is still growing."
+        }
+      ]
+    },
+    {
+      "slug": "hands-free-bungee-leash",
+      "title": "Hands-Free Bungee Leash",
+      "subtitle": "Coffee in one hand, dog under control, no wrist strain",
+      "category": "walking",
+      "price": 3800,
+      "compareAt": 4900,
+      "badge": "Runner's pick",
+      "rating": 4.7,
+      "reviews": 268,
+      "stock": 180,
+      "weightOz": 9,
+      "supplierSku": "WW-LEA-01",
+      "options": [
+        {
+          "name": "Length",
+          "values": [
+            "4 ft",
+            "6 ft"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Charcoal",
+            "Sage"
+          ]
+        }
+      ],
+      "bullets": [
+        "Wear it around your waist or cross-body — hands stay free",
+        "Bungee section absorbs sudden lunges instead of yanking your shoulder",
+        "Two padded handles: one at the waist, one traffic handle near the clip",
+        "Swivel clip resists twisting when your dog circles you",
+        "Fits waists 27–48 in with a quick-release buckle"
+      ],
+      "description": "A hands-free leash only works if the shock absorption is in the right place. The bungee on this one sits between the waist attachment and the traffic handle, so it takes the hit on a lunge but leaves you a solid, non-stretchy grip when you need to shorten up at a crossing.\n\nThe waist belt is 1.5 in webbing with a soft liner, and the buckle releases with one hand. Use the 4 ft for city sidewalks and the 6 ft for trails and parks. Runners: the bungee keeps pace changes from turning into a tug on your lower back.",
+      "specs": {
+        "Material": "Climbing-grade nylon webbing, elastic bungee core",
+        "Lengths": "4 ft or 6 ft relaxed (stretches ~30%)",
+        "Waist fit": "27–48 in",
+        "Clip": "360° swivel carabiner",
+        "Weight": "9 oz",
+        "Warranty": "12 months against defects"
+      },
+      "faq": [
+        {
+          "q": "Is it safe for large breeds?",
+          "a": "It's rated for dogs up to 110 lb. Above that, use the traffic handle rather than relying on the bungee alone, and avoid using it hands-free on uneven ground."
+        },
+        {
+          "q": "Can I use it as a regular leash?",
+          "a": "Yes. Unclip the waist belt and hold the padded handle — it works exactly like a standard leash."
+        }
+      ]
+    },
+    {
+      "slug": "treat-dispensing-puzzle-ball",
+      "title": "Treat-Dispensing Puzzle Ball",
+      "subtitle": "15 minutes of focus instead of 15 minutes of chaos",
+      "category": "enrichment",
+      "price": 2600,
+      "compareAt": 3200,
+      "badge": "Boredom buster",
+      "rating": 4.6,
+      "reviews": 531,
+      "stock": 320,
+      "weightOz": 11,
+      "supplierSku": "WW-PUZ-01",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "Small (under 25 lb)",
+            "Large (25 lb+)"
+          ]
+        },
+        {
+          "name": "Difficulty",
+          "values": [
+            "Level 1",
+            "Level 2"
+          ]
+        }
+      ],
+      "bullets": [
+        "Adjustable internal gate — make it easy the first week, harder later",
+        "Twist-apart body for fast filling and dishwasher-safe cleaning",
+        "Made from food-grade, BPA-free natural rubber",
+        "Fits kibble, freeze-dried treats or a smear of peanut butter",
+        "Wobble base keeps it moving so dogs stay engaged"
+      ],
+      "description": "Most 'indestructible' toys are either too heavy to be fun or too hard to hold interest. This one trades on difficulty instead of toughness. Open the internal gate wide for the first few sessions so your dog wins fast and stays hooked, then narrow it as they figure out the pattern.\n\nTen to fifteen minutes of this kind of sniffing-and-rolling work tires a dog out more than a half-hour walk, because the nose does the work. Use it before you leave the house, before guests arrive, or during a thunderstorm.",
+      "specs": {
+        "Material": "Food-grade natural rubber, BPA-free",
+        "Sizes": "Small (under 25 lb) / Large (25 lb+)",
+        "Cleaning": "Dishwasher safe, top rack",
+        "Weight": "11 oz (large)",
+        "Note": "Supervise heavy chewers — no toy is indestructible",
+        "Warranty": "30 days against defects"
+      },
+      "faq": [
+        {
+          "q": "Will my power chewer destroy it?",
+          "a": "No rubber toy is chew-proof. If your dog's goal is destruction rather than food, use it in short supervised sessions and take it away when they finish. For unsupervised chewing, choose a nylon chew instead."
+        },
+        {
+          "q": "How much do I fill it?",
+          "a": "Start with about a quarter cup of their regular kibble at mealtime. It keeps the calories flat and the motivation high."
+        }
+      ]
+    },
+    {
+      "slug": "snuffle-mat-forage-garden",
+      "title": "Snuffle Mat · Forage Garden",
+      "subtitle": "Turns a meal into a 10-minute nose workout",
+      "category": "enrichment",
+      "price": 3400,
+      "compareAt": 4400,
+      "badge": "Great for seniors",
+      "rating": 4.7,
+      "reviews": 197,
+      "stock": 150,
+      "weightOz": 16,
+      "supplierSku": "WW-SNU-01",
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Meadow",
+            "Slate"
+          ]
+        }
+      ],
+      "bullets": [
+        "Over 60 fleece strips hide kibble at every depth",
+        "Non-slip backing stays put on hardwood and tile",
+        "Machine washable — the whole mat goes in, not just the top",
+        "Folds into a 10 in roll for travel and boarding",
+        "Works for flat-faced breeds and seniors who can't run after toys"
+      ],
+      "description": "Foraging is the easiest enrichment win in the house, because it asks nothing of your dog's body. Scatter a quarter cup of kibble through the fleece and let them find it. Most dogs take eight to twelve minutes to clear a full mat, and they finish calmer than when they started.\n\nThis one is built for actual use: the fleece strips are sewn to a base panel rather than tied, so nothing comes loose, and the whole mat is machine washable. The backing is textured rubber, not the slick stuff that skates across a kitchen floor.",
+      "specs": {
+        "Material": "Polyester fleece, rubber non-slip backing",
+        "Size": "28 x 19 in flat",
+        "Care": "Machine wash cold, tumble dry low",
+        "Weight": "16 oz",
+        "Best for": "Seniors, flat-faced breeds, rainy days",
+        "Warranty": "30 days against defects"
+      },
+      "faq": [
+        {
+          "q": "Is it safe to leave my dog alone with it?",
+          "a": "For most dogs, yes. If your dog tends to eat the mat rather than the food in it, use it supervised and remove it once the kibble is gone."
+        },
+        {
+          "q": "How often should I wash it?",
+          "a": "Every one to two weeks with normal use. Shake out crumbs after each session and it stays fresh longer."
+        }
+      ]
+    },
+    {
+      "slug": "lick-mat-calming-pad",
+      "title": "Lick Mat Calming Pad",
+      "subtitle": "Licking lowers the volume — baths, nail trims, fireworks",
+      "category": "enrichment",
+      "price": 1900,
+      "compareAt": 0,
+      "badge": "Under $20",
+      "rating": 4.5,
+      "reviews": 344,
+      "stock": 400,
+      "weightOz": 7,
+      "supplierSku": "WW-LIC-01",
+      "options": [
+        {
+          "name": "Pack",
+          "values": [
+            "Single",
+            "2-pack"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Sage",
+            "Rust"
+          ]
+        }
+      ],
+      "bullets": [
+        "Suction backing sticks to tile, glass, fridge doors and tub walls",
+        "Textured quadrants hold yogurt, pumpkin, wet food or peanut butter",
+        "Freeze it — a frozen mat lasts two to three times longer",
+        "Food-grade silicone, dishwasher and freezer safe",
+        "Two-pack price beats buying singles"
+      ],
+      "description": "Repetitive licking is one of the few things that reliably takes the edge off a stressed dog. Spread something soft, stick the mat to the tub wall or the fridge, and you get a handful of calm minutes to trim nails, wipe paws or get through a storm.\n\nThe texture here is a mix of wide ridges and tight dots, which matters: wide ridges are easy to clear and good for building confidence, tight dots take longer and stretch the session out. Freeze a filled mat the night before a grooming appointment.",
+      "specs": {
+        "Material": "Food-grade silicone",
+        "Size": "8 x 8 in",
+        "Care": "Dishwasher safe, freezer safe",
+        "Weight": "7 oz",
+        "Tip": "Supervise until your dog learns to lick rather than chew",
+        "Warranty": "30 days against defects"
+      },
+      "faq": [
+        {
+          "q": "Does it actually stick to a tub?",
+          "a": "Yes, on smooth non-porous surfaces — tile, glass, stainless steel, fiberglass tubs. It will not stick to grout lines, unfinished wood or textured walls."
+        },
+        {
+          "q": "What should I put on it?",
+          "a": "Plain yogurt, canned pumpkin (not pie filling), wet food, or xylitol-free peanut butter. Check the peanut butter label — xylitol is toxic to dogs."
+        }
+      ]
+    },
+    {
+      "slug": "deshedding-grooming-glove",
+      "title": "De-Shedding Grooming Glove",
+      "subtitle": "Pet them, and the loose fur comes off on the glove",
+      "category": "grooming",
+      "price": 1700,
+      "compareAt": 2400,
+      "badge": "Shedding season",
+      "rating": 4.6,
+      "reviews": 723,
+      "stock": 500,
+      "weightOz": 5,
+      "supplierSku": "WW-GLO-01",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "One size (adjustable)"
+          ]
+        },
+        {
+          "name": "Hand",
+          "values": [
+            "Right",
+            "Left"
+          ]
+        }
+      ],
+      "bullets": [
+        "259 soft silicone tips grab loose undercoat without scratching skin",
+        "Works dry — no water, no shampoo, no cleanup bath afterward",
+        "Peels off in one sheet, so the fur goes in the trash not on the floor",
+        "Doubles as a bath mitt and a massage glove",
+        "Adjustable wrist strap fits small and large hands"
+      ],
+      "description": "Dogs who hate the sound and pull of a deshedding rake will usually accept a glove, because it just feels like being petted. Use short strokes with the direction of the fur growth, five minutes a day during shedding season, and you will notice the difference on the couch before you notice it on the dog.\n\nThe tips are silicone, not rubber, which means they grip loose fur instead of yanking live coat. Rinse the glove under a tap and the fur sheet peels away in one piece.",
+      "specs": {
+        "Material": "Silicone tips, breathable mesh back",
+        "Tips": "259 soft tips",
+        "Fit": "Adjustable wrist strap, one size",
+        "Care": "Rinse and air dry, machine washable",
+        "Weight": "5 oz",
+        "Warranty": "30 days against defects"
+      },
+      "faq": [
+        {
+          "q": "Will it work on a double coat?",
+          "a": "It removes loose undercoat well on short and medium coats. For a heavy double coat like a Husky or Malamute, use it for maintenance between proper undercoat rake sessions."
+        },
+        {
+          "q": "Does it pull the fur?",
+          "a": "The tips are soft and rounded. Brush with light pressure — if your dog flinches, you are pressing too hard."
+        }
+      ]
+    },
+    {
+      "slug": "waterless-shampoo-foam",
+      "title": "No-Rinse Waterless Shampoo Foam",
+      "subtitle": "Clean dog between baths, no bathtub wrestling",
+      "category": "grooming",
+      "price": 2100,
+      "compareAt": 2800,
+      "badge": "Fresh coat",
+      "rating": 4.4,
+      "reviews": 186,
+      "stock": 260,
+      "weightOz": 10,
+      "supplierSku": "WW-FOA-01",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "6.8 fl oz",
+            "2-pack"
+          ]
+        }
+      ],
+      "bullets": [
+        "Pump foam, massage in, towel off — no water, no rinsing",
+        "Oatmeal and aloe formula, soap-free and pH-balanced for dogs",
+        "No added dyes, parabens or sulfates",
+        "One bottle is roughly 25 mid-size dogs or 60 paw spot-cleans",
+        "Unscented-light — does not fight your dog's own smell"
+      ],
+      "description": "Full baths strip coat oils if you do them too often, but a dog who rolled in something still needs dealing with. This foam covers the gap: pump it on, work it through the coat, towel dry, done in about ninety seconds.\n\nThe formula is soap-free and pH-balanced to canine skin (dogs sit around 6.5–7.5, humans around 5.5, which is why human shampoo causes itchiness). Keep one by the door for paws after rain, and one in the car for the drive home from the beach.",
+      "specs": {
+        "Volume": "6.8 fl oz (200 ml)",
+        "Formula": "Soap-free, oatmeal + aloe, pH-balanced",
+        "Free from": "Dyes, parabens, sulfates",
+        "Uses per bottle": "~25 full coats or ~60 spot cleans",
+        "Scent": "Light, unscented-leaning",
+        "Warranty": "30-day satisfaction guarantee"
+      },
+      "faq": [
+        {
+          "q": "Can I use it on a puppy?",
+          "a": "Yes, from 12 weeks. Avoid the eyes and inner ears, and towel dry rather than letting them air dry in a cold room."
+        },
+        {
+          "q": "Does it replace a real bath?",
+          "a": "No. It handles dirt, odor and surface grime between baths. Dogs who swim in salt water or get into anything greasy still need a proper rinse."
+        }
+      ]
+    },
+    {
+      "slug": "paw-cleaner-cup",
+      "title": "Paw Cleaner Cup",
+      "subtitle": "Mud stops at the door, not on the rug",
+      "category": "grooming",
+      "price": 2400,
+      "compareAt": 3100,
+      "badge": "Mud season pick",
+      "rating": 4.5,
+      "reviews": 289,
+      "stock": 210,
+      "weightOz": 12,
+      "supplierSku": "WW-PAW-01",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "Small",
+            "Medium",
+            "Large"
+          ]
+        }
+      ],
+      "bullets": [
+        "Silicone bristles reach between toes where towels never do",
+        "Twist the cup — the bristles do the scrubbing, not your hands",
+        "Works with plain water, no solution needed",
+        "Lid keeps it sealed in a car or a bag",
+        "Also soothes itchy paws after salted winter sidewalks"
+      ],
+      "description": "A towel moves mud around. This cup removes it. Fill with an inch of water, insert the paw, twist two or three times, pull out, dry — about ten seconds per paw and no floor cleanup afterward.\n\nSizing matters more than anything else here: the bristles need to touch the whole pad, so measure across the widest part of your dog's front paw. Small fits paws under 2 in, Medium 2–3 in, Large 3–4 in. Winter bonus: it rinses road salt off before your dog licks it.",
+      "specs": {
+        "Material": "Food-grade silicone bristles, BPA-free body",
+        "Sizes": "S (paw under 2 in) / M (2–3 in) / L (3–4 in)",
+        "Capacity": "Fills to 1 in of water",
+        "Care": "Rinse and air dry",
+        "Weight": "12 oz (medium)",
+        "Warranty": "30-day satisfaction guarantee"
+      },
+      "faq": [
+        {
+          "q": "Will my dog tolerate it?",
+          "a": "Most do once the water is lukewarm. Introduce it with an empty, dry cup and treats for two days before adding water."
+        },
+        {
+          "q": "Can I add shampoo?",
+          "a": "A drop of mild dog shampoo works. Skip it for a simple mud rinse — plain water is usually enough and rinses out faster."
+        }
+      ]
+    },
+    {
+      "slug": "weekend-walk-kit",
+      "title": "The Weekend Walk Kit",
+      "subtitle": "Harness + hands-free leash, matched and ready",
+      "category": "walking",
+      "price": 7900,
+      "compareAt": 9800,
+      "badge": "Save $19",
+      "rating": 4.9,
+      "reviews": 141,
+      "stock": 90,
+      "weightOz": 22,
+      "supplierSku": "WW-KIT-01",
+      "options": [
+        {
+          "name": "Harness size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Charcoal",
+            "Sage",
+            "Rust"
+          ]
+        },
+        {
+          "name": "Leash length",
+          "values": [
+            "4 ft",
+            "6 ft"
+          ]
+        }
+      ],
+      "bullets": [
+        "No-Pull Tactical Harness + Hands-Free Bungee Leash, color-matched",
+        "Save $19 versus buying both separately",
+        "Everything you need to fix pulling in one box",
+        "Same 12-month warranty on both pieces",
+        "Ships in one box from our US warehouse in 3–5 days"
+      ],
+      "description": "If the walk is the problem, fix both ends of the leash at once. The harness stops your dog from loading up against the clip, and the bungee leash takes the sting out of whatever lunges are left.\n\nThis is the bundle most of our first-time customers buy, and the one with the highest repeat-gift rate. Pick the harness size off the chest measurement and the leash length off where you walk: 4 ft for sidewalks, 6 ft for parks and trails.",
+      "specs": {
+        "Includes": "1 harness, 1 hands-free leash, sizing card",
+        "Material": "900D nylon, air-mesh lining, elastic bungee core",
+        "Sizes": "S / M / L / XL harness, 4 ft or 6 ft leash",
+        "Weight": "22 oz shipped",
+        "Warranty": "12 months against defects",
+        "Returns": "30 days, both pieces"
+      },
+      "faq": [
+        {
+          "q": "Can I return just one piece?",
+          "a": "Yes. Return either piece within 30 days and we refund the bundle minus the standalone price of what you kept."
+        },
+        {
+          "q": "Do the colors match exactly?",
+          "a": "They are dyed from the same batch. Minor shade variation between nylon and webbing is normal and not considered a defect."
+        }
+      ]
+    }
+  ]
+}

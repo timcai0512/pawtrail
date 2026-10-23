@@ -1,0 +1,10 @@
+node_modules/
+.public/
+.wrangler/
+.dev.vars
+dist/
+*.log
+.DS_Store
+public/assets/img/*.svg
+public/
+.local-dev.sqlite

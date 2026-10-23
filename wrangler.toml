@@ -1,0 +1,27 @@
+name = "pawtrail"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "public"
+
+# ---- D1 数据库（免费额度：5GB 存储 / 每天 500 万次读）----
+# 先在 Cloudflare 控制台建库，把返回的 database_id 填到这里
+[[d1_databases]]
+binding = "DB"
+database_name = "pawtrail-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# ---- 环境变量（非密钥）----
+[vars]
+SITE_URL = "https://pawtrail.pages.dev"
+STORE_NAME = "Paw & Trail"
+SUPPORT_EMAIL = "support@pawandtrail.com"
+CURRENCY = "USD"
+FREE_SHIPPING_THRESHOLD_CENTS = 1999
+FLAT_SHIPPING_CENTS = 595
+# 未配置 Stripe 时自动进入本地演示模式（订单直接落库，不跳真实支付）
+DEMO_MODE = "false"
+
+# ---- 密钥：不要写进 git，用 wrangler pages secret put 或 .dev.vars ----
+# STRIPE_SECRET_KEY         = sk_live_xxx / sk_test_xxx
+# STRIPE_WEBHOOK_SECRET     = whsec_xxx
+# ADMIN_TOKEN               = 一串随机长字符串，后台口令
+# RESEND_API_KEY            = 可选，用于发订单邮件

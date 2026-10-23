@@ -1,0 +1,21 @@
+{
+  "name": "pawtrail",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Wagwell - US dog gear DTC store on Cloudflare Pages (free tier)",
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "dev": "wrangler pages dev public --d1=pawtrail-db --local --ip 0.0.0.0 --port 8788",
+    "dev:local": "node --experimental-sqlite scripts/dev-server.mjs",
+    "preview": "python3 scripts/preview.py",
+    "db:create": "wrangler d1 create pawtrail-db",
+    "db:schema": "wrangler d1 execute pawtrail-db --file=./db/schema.sql",
+    "db:seed": "wrangler d1 execute pawtrail-db --file=./db/seed.sql",
+    "db:local": "wrangler d1 execute pawtrail-db --local --file=./db/schema.sql && wrangler d1 execute pawtrail-db --local --file=./db/seed.sql",
+    "deploy": "npm run build && wrangler pages deploy public --project-name=pawtrail"
+  },
+  "devDependencies": {
+    "wrangler": "^3.80.0"
+  }
+}

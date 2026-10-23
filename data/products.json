@@ -1,0 +1,101 @@
+{
+  "store": {
+    "name": "Paw & Trail",
+    "tagline": "Outdoor gear for adventurous dogs.",
+    "description": "A soft, breathable dog muzzle in four sizes. Ships from US warehouses in 3–5 days.",
+    "email": "support@pawandtrail.com",
+    "phone": "+1 (415) 555-0132",
+    "address": "1847 Market St, Suite 210, San Francisco, CA 94103"
+  },
+  "legal": {
+    "entityName": "[LEGAL ENTITY NAME]",
+    "stateOfIncorporation": "[STATE OF INCORPORATION]",
+    "governingState": "[YOUR STATE]",
+    "registeredAddress": "1847 Market St, Suite 210, San Francisco, CA 94103"
+  },
+  "categories": [
+    {
+      "id": "muzzles",
+      "name": "Muzzles",
+      "blurb": "Soft, breathable and adjustable — for walks, vet visits, grooming and training."
+    }
+  ],
+  "products": [
+    {
+      "slug": "dog-muzzle",
+      "title": "Adjustable Breathable Dog Muzzle",
+      "subtitle": "Soft mesh fit for walks, vet visits, grooming and training",
+      "category": "muzzles",
+      "price": 1099,
+      "compareAt": 0,
+      "badge": "4 sizes · $10.99",
+      "rating": 0,
+      "reviews": 0,
+      "stock": 260,
+      "weightOz": 6,
+      "supplierSku": "PT-MUZ-01",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "optionMeta": {
+        "Size": {
+          "S": "7–8.5 in · Chihuahua, Yorkie",
+          "M": "9–10.5 in · Beagle, Corgi",
+          "L": "11.5–13 in · Lab, Golden",
+          "XL": "13.5–16.5 in · Rottweiler, Mastiff"
+        }
+      },
+      "screenCaptions": [
+        "Soft, breathable and adjustable — the muzzle your dog actually tolerates",
+        "The problem: rigid cage muzzles rub, overheat and scare people",
+        "The fix: air-mesh panels, soft padded edges, one-second quick release",
+        "Materials: nylon webbing, breathable air mesh, soft neoprene lining",
+        "Made for walks, training, vet visits, grooming and nail trims",
+        "Size guide — measure snout circumference, mouth closed",
+        "Fits most popular US breeds from Chihuahua to Great Dane",
+        "How to wear: three steps, under a minute the first time",
+        "Versus traditional cage muzzles — see the difference",
+        "Machine washable, reflective strips, supervised use only",
+        "Find your size and add to cart — ships from a US warehouse"
+      ],
+      "bullets": [
+        "Breathable mesh with soft padding — comfortable for walks, vet visits and grooming",
+        "Quick-release buckle and adjustable strap: slip on, adjust, clip in seconds",
+        "Four sizes (S–XL) sized by snout circumference, not weight",
+        "Fits most popular US breeds — see the breed chart and measure first",
+        "Soft, flexible design — a calmer alternative to rigid cage muzzles"
+      ],
+      "description": "A muzzle should be something your dog tolerates, not fights. This one is built from breathable mesh with soft padding along the pressure points, and it fastens with a single adjustable strap and quick-release buckle — slip on, adjust, clip.\n\nSizing is by snout circumference, measured around the widest part of the muzzle (see the size chart image). S fits 7–8.5 in (18–22 cm), M 9–10.5 in (23–27 cm), L 11.5–13 in (29–33 cm), XL 13.5–16.5 in (34–42 cm). Reference ranges, not a guarantee — measure before you order.\n\nSafety note: always supervise your dog while wearing a muzzle. This is not a bark-prevention device. Not recommended for short-nosed breeds (French Bulldogs, Pugs, Boston Terriers) — their airway is already restricted and a standard mesh muzzle will not fit them properly.\n\nUse it for: vet visits, grooming, training introductions, and walks where your dog picks everything up off the sidewalk.",
+      "specs": {
+        "Material": "Breathable mesh, soft padding, quick-release buckle",
+        "Sizes": "S (7–8.5 in) / M (9–10.5 in) / L (11.5–13 in) / XL (13.5–16.5 in) snout circumference",
+        "Color": "Black",
+        "Weight": "6 oz",
+        "Care": "Hand wash cold, air dry",
+        "Note": "Always supervise your dog while wearing a muzzle"
+      },
+      "faq": [
+        {
+          "q": "How do I pick a size?",
+          "a": "Measure around your dog's snout at its widest point (just past the nose leather). S fits 7–8.5 in, M 9–10.5 in, L 11.5–13 in, XL 13.5–16.5 in. The strap adjusts within the range, so if your dog is between sizes, size up and tighten."
+        },
+        {
+          "q": "Will it fit a French Bulldog or Pug?",
+          "a": "No — short-nosed (brachycephalic) breeds are intentionally excluded from our size chart. Their airway is already restricted and a standard mesh muzzle does not fit them safely. Ask your vet or a trainer about brachycephalic-specific options."
+        },
+        {
+          "q": "Can it stop barking?",
+          "a": "No, and a muzzle should never be used for that. It is designed for safe, comfortable management during vet visits, grooming and walks. A dog must be able to pant freely to cool down."
+        }
+      ]
+    }
+  ]
+}

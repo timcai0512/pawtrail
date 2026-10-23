@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact &amp; order tracking | Paw &amp; Trail</title>
+<meta name="description" content="Track your Paw &amp; Trail order or get help with sizing, shipping and returns. We answer within one business day.">
+<link rel="canonical" href="{{SITE_URL}}/contact/">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{{HEADER}}
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> Contact</nav>
+      <h1>Contact &amp; order tracking</h1>
+      <p class="lede">A human answers, Monday to Friday, 9am–6pm PT. Most questions get a reply within one business day.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-layout">
+      <div class="contact-card">
+        <h2>Find your order</h2>
+        <p>Enter the email you checked out with and your order number (it looks like <code>WW-2410-XXXX</code>).</p>
+        <form id="trackForm" novalidate>
+          <label for="tEmail">Email</label>
+          <input id="tEmail" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+          <label for="tOrder">Order number</label>
+          <input id="tOrder" name="order" type="text" required placeholder="WW-2410-0001">
+          <button class="btn btn-primary btn-block" type="submit">Look up order</button>
+          <p class="form-note" id="trackNote" role="status"></p>
+        </form>
+        <div id="trackResult" class="track-result" hidden></div>
+      </div>
+
+      <div class="contact-side">
+        <h2>Other ways to reach us</h2>
+        <p><strong>Email</strong><br><a href="mailto:support@pawandtrail.com">support@pawandtrail.com</a></p>
+        <p><strong>Sizing help</strong><br>Send your dog's weight, breed and chest measurement and we'll tell you which size to pick before you order.</p>
+        <p><strong>Returns</strong><br>See the <a href="/returns/">returns page</a> for the three-step process.</p>
+        <p><strong>Business address</strong><br>1847 Market St, Suite 210<br>San Francisco, CA 94103</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+{{FOOTER}}
+<script src="/assets/js/app.js" defer></script>
+<script src="/assets/js/contact.js" defer></script>
+</body>
+</html>

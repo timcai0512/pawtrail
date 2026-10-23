@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | Paw &amp; Trail</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+{{HEADER}}
+
+<main id="main">
+  <section class="section">
+    <div class="wrap">
+      <h1>Store admin</h1>
+      <p class="lede">Orders, fulfillment and tracking numbers. This page is not linked publicly — keep your admin token private.</p>
+
+      <div id="gate" class="gate">
+        <label for="token">Admin token</label>
+        <input id="token" type="password" placeholder="ADMIN_TOKEN" autocomplete="current-password">
+        <button class="btn btn-primary" id="gateBtn" type="button">Unlock</button>
+        <p class="form-note" id="gateNote"></p>
+        <p class="hint">Local dev: the token lives in <code>.dev.vars</code>. In production set it with <code>wrangler pages secret put ADMIN_TOKEN</code>.</p>
+      </div>
+
+      <div id="panel" hidden>
+        <div class="stats" id="stats"></div>
+
+        <div class="admin-bar">
+          <h2>Orders</h2>
+          <div class="admin-filters">
+            <select id="statusFilter">
+              <option value="">All statuses</option>
+              <option value="paid">Paid / to pack</option>
+              <option value="fulfilled">Fulfilled</option>
+              <option value="shipped">Shipped</option>
+              <option value="refunded">Refunded</option>
+            </select>
+            <button class="btn btn-outline btn-sm" id="exportCsv" type="button">Export CSV for warehouse</button>
+            <button class="btn btn-ghost btn-sm" id="logoutBtn" type="button">Lock</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Order</th><th>Date</th><th>Customer</th><th>Items</th>
+                <th>Total</th><th>Status</th><th>Tracking</th><th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="orderRows"></tbody>
+          </table>
+        </div>
+        <p class="empty" id="adminEmpty" hidden>No orders yet.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+{{FOOTER}}
+<script src="/assets/js/app.js" defer></script>
+<script src="/assets/js/admin.js" defer></script>
+</body>
+</html>
