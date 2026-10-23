@@ -1,6 +1,6 @@
 -- Paw & Trail D1 schema
--- 执行：npx wrangler d1 execute wagwell-db --file=./db/schema.sql
--- 本地：npx wrangler d1 execute wagwell-db --local --file=./db/schema.sql
+-- 执行：npx wrangler d1 execute pawtrail-db --file=./db/schema.sql --remote
+-- 本地：npx wrangler d1 execute pawtrail-db --local --file=./db/schema.sql
 
 DROP TABLE IF EXISTS order_items;
 DROP TABLE IF EXISTS orders;
@@ -100,7 +100,7 @@ CREATE TABLE coupons (
 );
 INSERT OR IGNORE INTO coupons (code, kind, value, min_subtotal_cents) VALUES
   ('PAWTRAIL10', 'percent', 10, 0),
-  ('FIRSTWALK', 'fixed',   500, 4900);
+  ('FIRSTWALK', 'fixed',   500, 1999);
 
 CREATE TABLE events (
   id         INTEGER PRIMARY KEY AUTOINCREMENT,
