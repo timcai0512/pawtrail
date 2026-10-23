@@ -7,7 +7,7 @@ pages_build_output_dir = "public"
 [[d1_databases]]
 binding = "DB"
 database_name = "pawtrail-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "19d2ca5d-9264-4d3e-aa8b-9cf3d3c8d63b"
 
 # ---- 环境变量（非密钥）----
 [vars]
