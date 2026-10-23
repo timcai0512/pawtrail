@@ -75,13 +75,13 @@ export async function onRequest(context) {
       const shipping = shippingFor(subtotal - discount, env);
       const total = Math.max(0, subtotal - discount) + shipping;
       const number = orderNumber();
-      const siteUrl = (env.SITE_URL || 'https://wagwell.pages.dev').replace(/\/$/, '');
+      const siteUrl = (env.SITE_URL || 'https://pawtrail.pages.dev').replace(/\/$/, '');
 
       /* No Stripe key yet? Run in demo mode: the order is recorded and we
          skip straight to the confirmation page. */
       if (!stripeEnabled(env)) {
         const order = await createOrder(env, {
-          order_number: number, email: 'demo@wagwell.local', status: 'paid',
+          order_number: number, email: 'demo@pawtrail.local', status: 'paid',
           session_id: 'demo_' + number,
           subtotal_cents: subtotal, shipping_cents: shipping, discount_cents: discount,
           total_cents: total, coupon: code || '', items,

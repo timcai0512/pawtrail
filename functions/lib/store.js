@@ -60,7 +60,7 @@ export function orderNumber() {
   const yy = String(d.getUTCFullYear()).slice(-2);
   const mm = String(d.getUTCMonth() + 1).padStart(2, '0');
   const rnd = String(Math.floor(Math.random() * 9000) + 1000);
-  return `WW-${yy}${mm}-${rnd}`;
+  return `PT-${yy}${mm}-${rnd}`;
 }
 
 export async function createOrder(env, data) {

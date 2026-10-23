@@ -111,7 +111,7 @@ export async function sendOrderEmail(env, order) {
       method: 'POST',
       headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
       body: JSON.stringify({
-        from: `${env.STORE_NAME || 'Wagwell'} <orders@${(env.SITE_URL || 'wagwell.com').replace(/^https?:\/\//, '')}>`,
+        from: `${env.STORE_NAME || 'Paw & Trail'} <orders@${(env.SITE_URL || 'pawtrail.com').replace(/^https?:\/\//, '')}>`,
         to: [order.email],
         subject: `Order ${order.order_number} confirmed`,
         html: `<h2>Thanks — order ${escapeHtml(order.order_number)} is confirmed.</h2>

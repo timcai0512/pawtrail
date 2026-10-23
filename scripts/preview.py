@@ -247,7 +247,7 @@ def api(parts, query, method, headers, body):
                   shipping_cents, discount_cents, total_cents, currency, coupon, notes,
                   created_at, updated_at)
                 VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)
-            """, (number, "demo_" + number, "demo@wagwell.local", "paid", subtotal,
+            """, (number, "demo_" + number, "demo@pawtrail.local", "paid", subtotal,
                   total - max(0, subtotal - discount), discount, total, "USD", code,
                   "DEMO MODE — no payment was taken", now_str(), now_str()))
             oid = cur.lastrowid

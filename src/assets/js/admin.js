@@ -123,7 +123,7 @@
       var blob = new Blob([header + body], { type: 'text/csv' });
       var a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = 'wagwell-orders.csv';
+      a.download = 'pawtrail-orders.csv';
       a.click();
     });
   });
